@@ -270,7 +270,7 @@ Partial Class MainUI
         GroupBox1.Size = New Size(155, 101)
         GroupBox1.TabIndex = 0
         GroupBox1.TabStop = False
-        GroupBox1.Text = "Audio Soruce"
+        GroupBox1.Text = "Audio Source"
         ' 
         ' CAP_RadioButton
         ' 
@@ -1099,7 +1099,7 @@ Partial Class MainUI
         Label22.Name = "Label22"
         Label22.Size = New Size(117, 60)
         Label22.TabIndex = 29
-        Label22.Text = "The Web-UI is a" & vbCrLf & "seperate tool. Set the" & vbCrLf & "[HTTP] port number" & vbCrLf & "in Config Tab"
+        Label22.Text = "The Web-UI is a" & vbCrLf & "separate tool. Set the" & vbCrLf & "[HTTP] port number" & vbCrLf & "in Config Tab"
         ' 
         ' LaunchWebUIBtn
         ' 

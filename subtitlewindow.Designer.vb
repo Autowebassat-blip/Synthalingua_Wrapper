@@ -259,7 +259,7 @@ Partial Class subtitlewindow
         convert_text_to_stars.CheckOnClick = True
         convert_text_to_stars.Name = "convert_text_to_stars"
         convert_text_to_stars.Size = New Size(174, 22)
-        convert_text_to_stars.Text = "convert themt to *."
+        convert_text_to_stars.Text = "convert them to *."
         ' 
         ' convert_text_to_empty
         ' 
